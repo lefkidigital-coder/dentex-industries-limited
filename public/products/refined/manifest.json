@@ -1,0 +1,454 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "category": "Agrovet",
+      "source": "120ML HDPE CLEAR LONG NECK BOTTLE WITH BLUE 25MM CAP.png",
+      "path": "public/products/refined/agrovet/01-120ml-hdpe-clear-long-neck-bottle-with-blue-25mm-cap.webp"
+    },
+    {
+      "id": 2,
+      "category": "Agrovet",
+      "source": "120ML HDPE ORANGE LONG NECK WITH GREEN 25MM CAP.png",
+      "path": "public/products/refined/agrovet/02-120ml-hdpe-orange-long-neck-with-green-25mm-cap.webp"
+    },
+    {
+      "id": 3,
+      "category": "Agrovet",
+      "source": "120ML HDPE WHITELONG NECK WITH YELLOW 25MM CAP.png",
+      "path": "public/products/refined/agrovet/03-120ml-hdpe-whitelong-neck-with-yellow-25mm-cap.webp"
+    },
+    {
+      "id": 4,
+      "category": "Agrovet",
+      "source": "120ML LONG NECK BOTTLES.png",
+      "path": "public/products/refined/agrovet/04-120ml-long-neck-bottles.webp"
+    },
+    {
+      "id": 5,
+      "category": "Agrovet",
+      "source": "1L HDPE BATTERY ACID BOTTLE.png",
+      "path": "public/products/refined/agrovet/05-1l-hdpe-battery-acid-bottle.webp"
+    },
+    {
+      "id": 6,
+      "category": "Agrovet",
+      "source": "1L HDPE BLACK JERRYCAN WITH RED 28MM BERICAP.png",
+      "path": "public/products/refined/agrovet/06-1l-hdpe-black-jerrycan-with-red-28mm-bericap.webp"
+    },
+    {
+      "id": 7,
+      "category": "Agrovet",
+      "source": "1L HDPE GREEN JERRYCAN WITH GREEN 28MM BERICAP.png",
+      "path": "public/products/refined/agrovet/07-1l-hdpe-green-jerrycan-with-green-28mm-bericap.webp"
+    },
+    {
+      "id": 8,
+      "category": "Agrovet",
+      "source": "1L HDPE WHITE JERRYCAN WITH WHITE 28MM BERICAP.png",
+      "path": "public/products/refined/agrovet/08-1l-hdpe-white-jerrycan-with-white-28mm-bericap.webp"
+    },
+    {
+      "id": 9,
+      "category": "Agrovet",
+      "source": "500ML HDPE WHITE BOTTLE WITH RATCHET CAP CLOSURE.png",
+      "path": "public/products/refined/agrovet/09-500ml-hdpe-white-bottle-with-ratchet-cap-closure.webp"
+    },
+    {
+      "id": 10,
+      "category": "Agrovet",
+      "source": "5L HDPE BLACK  JERRCAN (OLD HANDLE) WITH WHITE 39MM RATCHET CAP3.png",
+      "path": "public/products/refined/agrovet/10-5l-hdpe-black-jerrcan-old-handle-with-white-39mm-ratchet-cap3.webp"
+    },
+    {
+      "id": 11,
+      "category": "Cosmetics",
+      "source": "_DSC0940500MLLiquid.png",
+      "path": "public/products/refined/cosmetics/11-dsc0940500mlliquid.webp"
+    },
+    {
+      "id": 12,
+      "category": "Cosmetics",
+      "source": "100ML NEW BOTTLE (WHITE).png",
+      "path": "public/products/refined/cosmetics/12-100ml-new-bottle-white.webp"
+    },
+    {
+      "id": 13,
+      "category": "Cosmetics",
+      "source": "100ML OLD TYPE BOTTLE.png",
+      "path": "public/products/refined/cosmetics/13-100ml-old-type-bottle.webp"
+    },
+    {
+      "id": 14,
+      "category": "Cosmetics",
+      "source": "1L HDPE CLEAR JERRYCAN WITH WHITE 28MM BERICAP2.png",
+      "path": "public/products/refined/cosmetics/14-1l-hdpe-clear-jerrycan-with-white-28mm-bericap2.webp"
+    },
+    {
+      "id": 15,
+      "category": "Cosmetics",
+      "source": "1L HDPEW HITEJERRYCAN WITH WHITE 28MM BERICAP2.png",
+      "path": "public/products/refined/cosmetics/15-1l-hdpew-hitejerrycan-with-white-28mm-bericap2.webp"
+    },
+    {
+      "id": 16,
+      "category": "Cosmetics",
+      "source": "500ML HDPE CLEAR BOTTLE.png",
+      "path": "public/products/refined/cosmetics/16-500ml-hdpe-clear-bottle.webp"
+    },
+    {
+      "id": 17,
+      "category": "Cosmetics",
+      "source": "5L HDPE CLEAR JERRYCAN (NEW HANDLE) WITH WHITE 39MM BERICAP.png",
+      "path": "public/products/refined/cosmetics/17-5l-hdpe-clear-jerrycan-new-handle-with-white-39mm-bericap.webp"
+    },
+    {
+      "id": 18,
+      "category": "food and beverage",
+      "source": "_DSC0728_1KGJarScrewRed.png",
+      "path": "public/products/refined/food-and-beverage/18-dsc0728-1kgjarscrewred.webp"
+    },
+    {
+      "id": 19,
+      "category": "food and beverage",
+      "source": "_DSC0731_800JarScrewGreen.png",
+      "path": "public/products/refined/food-and-beverage/19-dsc0731-800jarscrewgreen.webp"
+    },
+    {
+      "id": 20,
+      "category": "food and beverage",
+      "source": "_DSC0759_edit(removaloftext).png",
+      "path": "public/products/refined/food-and-beverage/20-dsc0759-edit-removaloftext.webp"
+    },
+    {
+      "id": 21,
+      "category": "food and beverage",
+      "source": "_DSC0764.png",
+      "path": "public/products/refined/food-and-beverage/21-dsc0764.webp"
+    },
+    {
+      "id": 22,
+      "category": "food and beverage",
+      "source": "_DSC0803.png",
+      "path": "public/products/refined/food-and-beverage/22-dsc0803.webp"
+    },
+    {
+      "id": 23,
+      "category": "food and beverage",
+      "source": "100G HDPE SPICE JAR WITH 56MM RED CAP.png",
+      "path": "public/products/refined/food-and-beverage/23-100g-hdpe-spice-jar-with-56mm-red-cap.webp"
+    },
+    {
+      "id": 24,
+      "category": "food and beverage",
+      "source": "100G TALL SPICE JAR WITH RED CAP.png",
+      "path": "public/products/refined/food-and-beverage/24-100g-tall-spice-jar-with-red-cap.webp"
+    },
+    {
+      "id": 25,
+      "category": "food and beverage",
+      "source": "1KG TAKE AWAY CONTAINER WITH BLUE LID.png",
+      "path": "public/products/refined/food-and-beverage/25-1kg-take-away-container-with-blue-lid.webp"
+    },
+    {
+      "id": 26,
+      "category": "food and beverage",
+      "source": "250G WHITE SCREW JAR WITH GREEN 68MM CAP.png",
+      "path": "public/products/refined/food-and-beverage/26-250g-white-screw-jar-with-green-68mm-cap.webp"
+    },
+    {
+      "id": 27,
+      "category": "food and beverage",
+      "source": "2L HDPE CLEAR JERRYCAN WITH WHITE 39MM RATCHET CAP.png",
+      "path": "public/products/refined/food-and-beverage/27-2l-hdpe-clear-jerrycan-with-white-39mm-ratchet-cap.webp"
+    },
+    {
+      "id": 28,
+      "category": "food and beverage",
+      "source": "2L HDPE CLEAR JERRYCAN WITH WHITE 39MM RATCHET CAP2.png",
+      "path": "public/products/refined/food-and-beverage/28-2l-hdpe-clear-jerrycan-with-white-39mm-ratchet-cap2.webp"
+    },
+    {
+      "id": 29,
+      "category": "food and beverage",
+      "source": "3L HDPE CLEAR JERRYCAN  (SIDE HANDLE) WITH WHITE 39MM BERICAP.png",
+      "path": "public/products/refined/food-and-beverage/29-3l-hdpe-clear-jerrycan-side-handle-with-white-39mm-bericap.webp"
+    },
+    {
+      "id": 30,
+      "category": "food and beverage",
+      "source": "500CC WHITE JAR1.png",
+      "path": "public/products/refined/food-and-beverage/30-500cc-white-jar1.webp"
+    },
+    {
+      "id": 31,
+      "category": "food and beverage",
+      "source": "500G TAKE AWAY CONTAINER WITH LID.png",
+      "path": "public/products/refined/food-and-beverage/31-500g-take-away-container-with-lid.webp"
+    },
+    {
+      "id": 32,
+      "category": "food and beverage",
+      "source": "5L HDPE CLEAR  JERRCAN (OLD HANDLE) WITH PINK 39MM RATCHET CAP.png",
+      "path": "public/products/refined/food-and-beverage/32-5l-hdpe-clear-jerrcan-old-handle-with-pink-39mm-ratchet-cap.webp"
+    },
+    {
+      "id": 33,
+      "category": "food and beverage",
+      "source": "5L HDPE CLEAR JERRYCAN (NEW HANDLE) WITH WHITE 39MM BERICAP.png",
+      "path": "public/products/refined/food-and-beverage/33-5l-hdpe-clear-jerrycan-new-handle-with-white-39mm-bericap.webp"
+    },
+    {
+      "id": 34,
+      "category": "food and beverage",
+      "source": "5L HDPE CLEAR JERRYCAN (NEW HANDLE) WITH WHITE 39MM BERICAP2.png",
+      "path": "public/products/refined/food-and-beverage/34-5l-hdpe-clear-jerrycan-new-handle-with-white-39mm-bericap2.webp"
+    },
+    {
+      "id": 35,
+      "category": "food and beverage",
+      "source": "5L HDPE WHITE JERRYCAN (OLD HANDLE) WITH GREEN 39MM BERICAP2.png",
+      "path": "public/products/refined/food-and-beverage/35-5l-hdpe-white-jerrycan-old-handle-with-green-39mm-bericap2.webp"
+    },
+    {
+      "id": 36,
+      "category": "food and beverage",
+      "source": "600CC JAR WITH WHITE CAP.png",
+      "path": "public/products/refined/food-and-beverage/36-600cc-jar-with-white-cap.webp"
+    },
+    {
+      "id": 37,
+      "category": "food and beverage",
+      "source": "DENTEX CUTLERY.png",
+      "path": "public/products/refined/food-and-beverage/37-dentex-cutlery.webp"
+    },
+    {
+      "id": 38,
+      "category": "food and beverage",
+      "source": "DENTEX PREFORM.png",
+      "path": "public/products/refined/food-and-beverage/38-dentex-preform.webp"
+    },
+    {
+      "id": 39,
+      "category": "food and beverage",
+      "source": "DENTEX SPOON(PAPAYA RED).png",
+      "path": "public/products/refined/food-and-beverage/39-dentex-spoon-papaya-red.webp"
+    },
+    {
+      "id": 40,
+      "category": "food and beverage",
+      "source": "DENTEX SPOONS(WHITE).png",
+      "path": "public/products/refined/food-and-beverage/40-dentex-spoons-white.webp"
+    },
+    {
+      "id": 41,
+      "category": "food and beverage",
+      "source": "DENTEX SPOONS(WHITE)2.png",
+      "path": "public/products/refined/food-and-beverage/41-dentex-spoons-white-2.webp"
+    },
+    {
+      "id": 42,
+      "category": "food and beverage",
+      "source": "PREFORM(BLUE).png",
+      "path": "public/products/refined/food-and-beverage/42-preform-blue.webp"
+    },
+    {
+      "id": 43,
+      "category": "food and beverage",
+      "source": "PREFORM(CLEAR).png",
+      "path": "public/products/refined/food-and-beverage/43-preform-clear.webp"
+    },
+    {
+      "id": 44,
+      "category": "food and beverage",
+      "source": "PREFORM(CLEAR)2.png",
+      "path": "public/products/refined/food-and-beverage/44-preform-clear-2.webp"
+    },
+    {
+      "id": 45,
+      "category": "Industrial",
+      "source": "1L HDPE BATTERY ACID BOTTLE.png",
+      "path": "public/products/refined/industrial/45-1l-hdpe-battery-acid-bottle.webp"
+    },
+    {
+      "id": 46,
+      "category": "Industrial",
+      "source": "1L HDPE BLACK JERRYCAN WITH RED 28MM BERICAP.png",
+      "path": "public/products/refined/industrial/46-1l-hdpe-black-jerrycan-with-red-28mm-bericap.webp"
+    },
+    {
+      "id": 47,
+      "category": "Industrial",
+      "source": "1L HDPE GREEN JERRYCAN WITH GREEN 28MM BERICAP.png",
+      "path": "public/products/refined/industrial/47-1l-hdpe-green-jerrycan-with-green-28mm-bericap.webp"
+    },
+    {
+      "id": 48,
+      "category": "Industrial",
+      "source": "1L HDPEW HITEJERRYCAN WITH WHITE 28MM BERICAP2.png",
+      "path": "public/products/refined/industrial/48-1l-hdpew-hitejerrycan-with-white-28mm-bericap2.webp"
+    },
+    {
+      "id": 49,
+      "category": "Industrial",
+      "source": "200ML HDPE BLACK BOTTLE.png",
+      "path": "public/products/refined/industrial/49-200ml-hdpe-black-bottle.webp"
+    },
+    {
+      "id": 50,
+      "category": "Industrial",
+      "source": "200ML HDPE BOTTLE WITH 28MM BERICAP.png",
+      "path": "public/products/refined/industrial/50-200ml-hdpe-bottle-with-28mm-bericap.webp"
+    },
+    {
+      "id": 51,
+      "category": "Industrial",
+      "source": "200ML ROUND BOTTLE.png",
+      "path": "public/products/refined/industrial/51-200ml-round-bottle.webp"
+    },
+    {
+      "id": 52,
+      "category": "Industrial",
+      "source": "3L HDPE BLACK JERRYCAN  (SIDE HANDLE) WITH WHITE 39MM BERICAP2.png",
+      "path": "public/products/refined/industrial/52-3l-hdpe-black-jerrycan-side-handle-with-white-39mm-bericap2.webp"
+    },
+    {
+      "id": 53,
+      "category": "Industrial",
+      "source": "500ML HDPE WHITE BOTTLE WITH RATCHET CAP CLOSURE.png",
+      "path": "public/products/refined/industrial/53-500ml-hdpe-white-bottle-with-ratchet-cap-closure.webp"
+    },
+    {
+      "id": 54,
+      "category": "Industrial",
+      "source": "5L HDPE CLEAR JERRYCAN (NEW HANDLE) WITH WHITE 39MM BERICAP2.png",
+      "path": "public/products/refined/industrial/54-5l-hdpe-clear-jerrycan-new-handle-with-white-39mm-bericap2.webp"
+    },
+    {
+      "id": 55,
+      "category": "Pharma",
+      "source": "_DSC0869.png",
+      "path": "public/products/refined/pharma/55-dsc0869.webp"
+    },
+    {
+      "id": 56,
+      "category": "Pharma",
+      "source": "1000CC JAR WITH WHITE  CAP.png",
+      "path": "public/products/refined/pharma/56-1000cc-jar-with-white-cap.webp"
+    },
+    {
+      "id": 57,
+      "category": "Pharma",
+      "source": "1000CC JAR WITH WHITE CAP 2.png",
+      "path": "public/products/refined/pharma/57-1000cc-jar-with-white-cap-2.webp"
+    },
+    {
+      "id": 58,
+      "category": "Pharma",
+      "source": "100CC HDPE JAR WITH WHITE CAP.png",
+      "path": "public/products/refined/pharma/58-100cc-hdpe-jar-with-white-cap.webp"
+    },
+    {
+      "id": 59,
+      "category": "Pharma",
+      "source": "100G SHORT SPICE JAR WITH WITHSCREW CAP.png",
+      "path": "public/products/refined/pharma/59-100g-short-spice-jar-with-withscrew-cap.webp"
+    },
+    {
+      "id": 60,
+      "category": "Pharma",
+      "source": "100ML OLD TYPE BOTTLE.png",
+      "path": "public/products/refined/pharma/60-100ml-old-type-bottle.webp"
+    },
+    {
+      "id": 61,
+      "category": "Pharma",
+      "source": "10ML MEASURING CUP.png",
+      "path": "public/products/refined/pharma/61-10ml-measuring-cup.webp"
+    },
+    {
+      "id": 62,
+      "category": "Pharma",
+      "source": "10ML MEASURING CUP2.png",
+      "path": "public/products/refined/pharma/62-10ml-measuring-cup2.webp"
+    },
+    {
+      "id": 63,
+      "category": "Pharma",
+      "source": "10ML MEASURING CUP3.png",
+      "path": "public/products/refined/pharma/63-10ml-measuring-cup3.webp"
+    },
+    {
+      "id": 64,
+      "category": "Pharma",
+      "source": "10ML MEASURING CUP4.png",
+      "path": "public/products/refined/pharma/64-10ml-measuring-cup4.webp"
+    },
+    {
+      "id": 65,
+      "category": "Pharma",
+      "source": "10ML MEASURING CUP5.png",
+      "path": "public/products/refined/pharma/65-10ml-measuring-cup5.webp"
+    },
+    {
+      "id": 66,
+      "category": "Pharma",
+      "source": "300CC JAR WITH WHITE CAP IN WHITE BACKGROUND.png",
+      "path": "public/products/refined/pharma/66-300cc-jar-with-white-cap-in-white-background.webp"
+    },
+    {
+      "id": 67,
+      "category": "Pharma",
+      "source": "300CC JAR WITH WHITE CAP.png",
+      "path": "public/products/refined/pharma/67-300cc-jar-with-white-cap.webp"
+    },
+    {
+      "id": 68,
+      "category": "Pharma",
+      "source": "30ML HDPE CLEAR BOTTLE 2.png",
+      "path": "public/products/refined/pharma/68-30ml-hdpe-clear-bottle-2.webp"
+    },
+    {
+      "id": 69,
+      "category": "Pharma",
+      "source": "500CC WHITE JAR1.png",
+      "path": "public/products/refined/pharma/69-500cc-white-jar1.webp"
+    },
+    {
+      "id": 70,
+      "category": "Pharma",
+      "source": "50G CLEAR PJ JAR WITH RED 39MM PJ CAP.png",
+      "path": "public/products/refined/pharma/70-50g-clear-pj-jar-with-red-39mm-pj-cap.webp"
+    },
+    {
+      "id": 71,
+      "category": "Pharma",
+      "source": "50G WHITE PJ JAR WITH WHITE 39MM PJ CAP.png",
+      "path": "public/products/refined/pharma/71-50g-white-pj-jar-with-white-39mm-pj-cap.webp"
+    },
+    {
+      "id": 72,
+      "category": "Pharma",
+      "source": "50G WHITE PJ JAR1.png",
+      "path": "public/products/refined/pharma/72-50g-white-pj-jar1.webp"
+    },
+    {
+      "id": 73,
+      "category": "Pharma",
+      "source": "60 ML BOTTLE (OLD TYPE 1).png",
+      "path": "public/products/refined/pharma/73-60-ml-bottle-old-type-1.webp"
+    },
+    {
+      "id": 74,
+      "category": "Pharma",
+      "source": "600CC JAR WITH WHITE CAP.png",
+      "path": "public/products/refined/pharma/74-600cc-jar-with-white-cap.webp"
+    },
+    {
+      "id": 75,
+      "category": "Pharma",
+      "source": "60ML HDPE BOTTLE WITH RED 28MM BERICAP.png",
+      "path": "public/products/refined/pharma/75-60ml-hdpe-bottle-with-red-28mm-bericap.webp"
+    }
+  ]
+}
