@@ -10,3 +10,10 @@
 - [x] Regenerate sitemap.xml with all 65 routes (8 main, 8 category, 49 product) on the published domain.
 - [x] Verify all pages, images and routes load with no Lovable-hosted requests, on desktop and mobile.
 - [x] Report export readiness, blockers and features needing WordPress reimplementation.
+
+# Refined product imagery update
+- [x] Match the 75 supplied WebP photos conservatively and record uncertain matches.
+- [x] Apply one shared image map to all catalogue, Quick View, gallery and related-product views.
+- [x] Create standalone transparent artwork for both heroes, eight category heroes/tiles and five showcases; retain Automotive.
+- [x] Verify all image URLs, category pages, filters, galleries and representative desktop/mobile layouts.
+- [x] Document changed files, placements and photos awaiting confirmation for WordPress.

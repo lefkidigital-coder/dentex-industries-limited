@@ -4,6 +4,7 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { ProductGrid } from "@/components/site/ProductCard";
 import { QuoteCta } from "@/components/site/QuoteCta";
 import { getCategory, productsByCategory, type CategorySlug } from "@/data/products";
+import { CATEGORY_ART } from "@/data/refined-images";
 
 export const Route = createFileRoute("/products/$category/")({
   loader: ({ params }) => {
@@ -17,6 +18,9 @@ export const Route = createFileRoute("/products/$category/")({
     }
     const t = `${loaderData.category.title} | Dentex Industries Ltd`;
     return {
+      links: [
+        { rel: "preload", as: "image", href: CATEGORY_ART[loaderData.category.slug].url, fetchPriority: "high" },
+      ],
       meta: [
         { title: t },
         { name: "description", content: loaderData.category.metaDescription },
@@ -31,10 +35,11 @@ export const Route = createFileRoute("/products/$category/")({
 function CategoryPage() {
   const { category } = Route.useLoaderData();
   const products = productsByCategory(category.slug as CategorySlug);
+  const art = CATEGORY_ART[category.slug];
 
   return (
     <Layout>
-      <PageHero eyebrow={category.name} title={category.title} subtitle={category.intro} />
+      <PageHero eyebrow={category.name} title={category.title} subtitle={category.intro} image={art.url} imageAlt={art.alt} />
 
       <section className="pt-8 sm:pt-10">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

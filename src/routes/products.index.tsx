@@ -9,6 +9,7 @@ import { captureGrid, flipGrid, isInitialMobileLoad, reducedMotion, riseIn, when
 import { ProductCard } from "@/components/site/ProductCard";
 import { QuoteCta } from "@/components/site/QuoteCta";
 import { CATEGORIES, PRODUCTS, type CategorySlug } from "@/data/products";
+import { CATEGORY_ART } from "@/data/refined-images";
 import heroComposition from "@/assets/products-hero-composition.webp.asset.json";
 
 // Phones and tablets use the existing 900px composition; only 3x screens, where
@@ -139,7 +140,7 @@ function Products() {
                   width={1447}
                   height={1087}
                   fetchPriority="high"
-                  alt="Dentex rigid plastic packaging range, jerrycans, bottles and jars"
+                  alt="Dentex packaging range with a clear jerrycan, large screw jar, round bottle, PET preforms and white spoons"
                   className="mx-auto w-full max-w-[560px] h-[min(52svh,380px)] sm:h-[400px] lg:h-[440px] object-contain"
                 />
               </picture>
@@ -217,6 +218,17 @@ function Products() {
                   params={{ category: c.slug }}
                    className="mould-press block h-full bg-card border border-border/60 rounded-2xl p-6 sm:p-8 hover:shadow-xl hover:border-accent/40"
                 >
+                  <div className="product-stage mb-6 h-40 overflow-hidden rounded-xl p-3">
+                    <img
+                      src={CATEGORY_ART[c.slug].url}
+                      alt={CATEGORY_ART[c.slug].alt}
+                      width={1200}
+                      height={900}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-contain transition-transform duration-500 hover:scale-105"
+                    />
+                  </div>
                   <h3 className="text-xl font-bold text-primary">{c.title}</h3>
                   <p className="mt-3 text-muted-foreground leading-relaxed">{c.intro}</p>
                   <span className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-accent">

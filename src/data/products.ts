@@ -51,6 +51,7 @@ import jarBlackBlackLid from "@/assets/jar-black-screw-black-lid.webp.asset.json
 import jarBlackRedLid from "@/assets/jar-black-screw-red-lid.webp.asset.json";
 
 import takeawayContainer from "@/assets/product-white-round-takeaway-container.png.asset.json";
+import { REFINED_PRODUCT_IMAGES } from "./refined-images";
 
 export type CategorySlug =
   | "bottles"
@@ -188,7 +189,7 @@ const baseSpecs: ProductSpecs = {
   industryFit: ON_REQUEST,
 };
 
-export const PRODUCTS: Product[] = [
+const PRODUCT_RECORDS: Product[] = [
   {
     slug: "1l-jerrycan-ratchet-cap",
     title: "1L Jerrycan with Ratchet Cap",
@@ -1051,6 +1052,12 @@ export const PRODUCTS: Product[] = [
     colours: [{ name: "White", hex: "#FFFFFF" }],
   },
 ];
+
+/** One imagery source for every product view; unmatched records keep their approved photos. */
+export const PRODUCTS: Product[] = PRODUCT_RECORDS.map((product) => {
+  const refined = REFINED_PRODUCT_IMAGES[product.slug];
+  return refined ? { ...product, images: refined } : product;
+});
 
 export const getCategory = (slug: string) => CATEGORIES.find((c) => c.slug === slug);
 export const productsByCategory = (slug: CategorySlug) =>
