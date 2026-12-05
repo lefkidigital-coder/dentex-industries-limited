@@ -17,7 +17,7 @@ import employee from "@/assets/industries-employee.webp.asset.json";
 import { ProductGrid } from "@/components/site/ProductCard";
 import { QuoteCta } from "@/components/site/QuoteCta";
 import { PRODUCTS, type CategorySlug } from "@/data/products";
-import { industryLabel } from "@/data/industries";
+import { industryLabel, industryRelatedProducts } from "@/data/industries";
 
 export const Route = createFileRoute("/industries")({
   head: () => ({
@@ -70,7 +70,7 @@ function Industries() {
             </div>
           </Reveal>
           <div className="mt-10">
-            <ProductGrid products={PRODUCTS.slice(0, 6)} />
+            <ProductGrid products={industryRelatedProducts(PRODUCTS, active)} />
           </div>
         </div>
       </section>

@@ -17,3 +17,10 @@
 - [x] Create standalone transparent artwork for both heroes, eight category heroes/tiles and five showcases; retain Automotive.
 - [x] Verify all image URLs, category pages, filters, galleries and representative desktop/mobile layouts.
 - [x] Document changed files, placements and photos awaiting confirmation for WordPress.
+
+# Preview-only original appearance and structure restoration
+- [x] Restore original Home/Products hero and six showcase binaries selectively from 8efe3e0; preserve category art and galleries.
+- [x] Restore missing 300cc jar and supplementary three-photo jar section without inventing specifications.
+- [x] Fix Products end spacing and reveal timing; compact shared footer and omit unverified socials.
+- [x] Link Home services to sector filters and select Industries related products from explicit mappings.
+- [x] Verify responsive pages, 50 products, jar images, filters, enquiry prefills and report limitations without publishing.

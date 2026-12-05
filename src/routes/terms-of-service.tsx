@@ -65,6 +65,8 @@ export const Route = createFileRoute("/terms-of-service")({
   head: () => ({
     meta: [
       { title: "Terms of Service | Dentex Industries Ltd" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "description", content: "Terms for using the Dentex Industries Limited website, product catalogue and enquiry services." },
       { property: "og:title", content: "Terms of Service | Dentex Industries Ltd" },
       { property: "og:description", content: "Terms for using the Dentex Industries Limited website, product catalogue and enquiry services." },

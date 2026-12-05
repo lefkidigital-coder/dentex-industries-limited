@@ -1,13 +1,13 @@
 import { Link } from "@tanstack/react-router";
-import { Linkedin, Twitter, Facebook, Mail, Phone, MapPin } from "lucide-react";
+import { Mail, Phone, MapPin } from "lucide-react";
 import { Logo } from "./Logo";
 import { COMPANY } from "@/data/company";
 
 export function Footer() {
   return (
     <footer className="bg-primary text-primary-foreground">
-      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
-        <div className="grid gap-8 sm:gap-10 lg:grid-cols-4">
+      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 sm:py-10 lg:px-8">
+        <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
             <span className="inline-grid place-items-center rounded-md bg-white px-3 py-2">
               <Logo variant="horizontal" className="h-9 w-auto" />
@@ -15,13 +15,6 @@ export function Footer() {
             <p className="mt-4 text-sm text-primary-foreground/90 leading-relaxed">
               Precision plastic packaging for East Africa's leading brands. Trusted since 1986.
             </p>
-            <div className="flex gap-3 mt-6">
-              {[Linkedin, Twitter, Facebook].map((Icon, i) => (
-                <a key={i} href="#" aria-label="social" className="grid h-9 w-9 place-items-center rounded-full bg-white/10 hover:bg-accent transition-colors">
-                  <Icon className="h-4 w-4" />
-                </a>
-              ))}
-            </div>
           </div>
 
           <div>
@@ -67,7 +60,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 sm:mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-primary-foreground/90">
+        <div className="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-primary-foreground/90">
           <p>© {new Date().getFullYear()} Dentex Industries Ltd. All rights reserved.</p>
           <p>Precision Plastic Packaging · Made in Kenya</p>
         </div>

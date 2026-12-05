@@ -80,15 +80,6 @@ const INDUSTRIES = [
 export type IndustrySelectorKey = (typeof INDUSTRIES)[number]["key"];
 type Key = IndustrySelectorKey;
 
-const SHOWCASE_ALTS: Record<Key, string> = {
-  pharma: "Pharmaceutical packaging: a 60ml bottle with red Bericap, 1000cc jar and 50g PJ jar",
-  food: "Food and beverage packaging: a 1kg screw jar, blue-lidded takeaway tub and PET preforms",
-  cosmetics: "Cosmetics packaging: a white 1L jerrycan, clear 500ml bottle and white 100ml bottle",
-  automotive: "Automotive packaging: a white battery-acid bottle and black HDPE jerrycan",
-  agrochemical: "Agrovet packaging: white and orange long-neck bottles, a black jerrycan and a 500ml bottle",
-  industrial: "Industrial packaging: a battery-acid bottle, black round bottle, black 3L jerrycan and 500ml bottle",
-};
-
 export function IndustrySelector({ active: activeProp, onChange }: { active?: Key; onChange?: (key: Key) => void } = {}) {
   const [localActive, setLocalActive] = useState<Key>("pharma");
   const active = activeProp ?? localActive;
@@ -188,8 +179,8 @@ export function IndustrySelector({ active: activeProp, onChange }: { active?: Ke
             {INDUSTRIES.filter((industry) => mounted.includes(industry.key)).map((industry) => {
               const url = images[industry.key].url;
               return (
-                <img key={industry.key} src={url} srcSet={`${sized(url, 820)} 820w, ${url} 1640w`} sizes="(min-width: 768px) 55vw, 100vw"
-                  alt={SHOWCASE_ALTS[industry.key]}
+                <img key={industry.key} src={url} srcSet={`${sized(url, 820)} 820w, ${url} 1641w`} sizes="(min-width: 768px) 55vw, 100vw"
+                  alt={`${industry.label} packaging application showcase`}
                   aria-hidden={shown !== industry.key}
                   decoding="async"
                   ref={(el) => { if (el?.complete && el.naturalWidth) onImageReady(industry.key); }}

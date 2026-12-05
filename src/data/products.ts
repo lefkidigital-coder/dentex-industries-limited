@@ -191,6 +191,15 @@ const baseSpecs: ProductSpecs = {
 
 const PRODUCT_RECORDS: Product[] = [
   {
+    slug: "300cc-jar",
+    title: "300cc Jar",
+    category: "jars-containers",
+    desc: "300cc jar with white cap.",
+    highlights: ["300cc capacity", "White cap"],
+    specs: { ...baseSpecs, capacityRange: "300cc" },
+    images: single("/products/refined/pharma/66-300cc-jar-with-white-cap-in-white-background.webp"),
+  },
+  {
     slug: "1l-jerrycan-ratchet-cap",
     title: "1L Jerrycan with Ratchet Cap",
     category: "jerrycans",

@@ -12,3 +12,5 @@
 - Keep industry taxonomy and multi-sector product matching in `src/data/industries.ts`, separate from product categories, so filters compose without changing catalogue records.
 - Product filter state uses validated URL search parameters, so industry CTAs, refreshes and shared links retain the selection.
 - Reuse `InspectionHero` for the approved Quality and Industries introduction layouts; crop image-only regions from supplied references rather than embedding screenshot text or navigation.
+- Industries related-product selections must use explicit industry mappings and rotate available categories, never catalogue-order slices, so a sector does not show unrelated products.
+- Clamp once-only reveal triggers to the document end so direct bottom jumps and short filtered pages cannot leave CTA content hidden.

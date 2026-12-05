@@ -140,7 +140,7 @@ function Products() {
                   width={1447}
                   height={1087}
                   fetchPriority="high"
-                  alt="Dentex packaging range with a clear jerrycan, large screw jar, round bottle, PET preforms and white spoons"
+                  alt="Dentex rigid plastic packaging range, jerrycans, bottles and jars"
                   className="mx-auto w-full max-w-[560px] h-[min(52svh,380px)] sm:h-[400px] lg:h-[440px] object-contain"
                 />
               </picture>
@@ -202,7 +202,7 @@ function Products() {
       </section>
 
       {/* Category shortcuts */}
-      <section className="bg-tech-grey py-12 sm:py-20">
+      <section className="bg-tech-grey py-8 sm:py-12">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <Reveal>
             <div className="max-w-2xl">
@@ -241,7 +241,7 @@ function Products() {
         </div>
       </section>
 
-      <QuoteCta />
+      <QuoteCta compact />
     </Layout>
   );
 }

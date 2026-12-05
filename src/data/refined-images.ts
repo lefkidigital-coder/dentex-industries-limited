@@ -30,6 +30,10 @@ function gallery(main: ImageView, ...alternates: ImageView[]): ProductImages {
  * category grids, Quick View, detail galleries and related products together.
  */
 export const REFINED_PRODUCT_IMAGES: Record<string, ProductImages> = {
+  "300cc-jar": gallery(
+    v(66, "300cc jar with white cap, main view"),
+    v(67, "300cc jar with white cap, alternative view"),
+  ),
   "1l-jerrycan-ratchet-cap": gallery(
     v(6, "Black 1L jerrycan with red cap"),
     v(7, "Green 1L jerrycan with green cap"),
@@ -117,6 +121,13 @@ export const REFINED_PRODUCT_IMAGES: Record<string, ProductImages> = {
   "plastic-forks": gallery(v(37, "White plastic fork shown with matching knife and spoon")),
   "plastic-knives": gallery(v(37, "White plastic knife shown with matching fork and spoon")),
 };
+
+/** Supplied jar styles with unconfirmed model details remain outside the catalogue. */
+export const MORE_JAR_STYLES = [
+  v(24, "Tall spice jar with red cap"),
+  v(55, "Small white screw jar"),
+  v(59, "Short spice jar with white screw cap"),
+];
 
 /** Transparent standalone artwork shared by category heroes and Explore tiles. */
 export const CATEGORY_ART: Record<CategorySlug, { url: string; alt: string }> = {

@@ -126,10 +126,13 @@ export function scrollReveal(el: HTMLElement, opts: { delay?: number } = {}) {
     gsap.set(el, { opacity: 0, y: MOTION.rise });
     ScrollTrigger.create({
       trigger: el,
-      start: "top 92%",
+      // A bottom jump must still enter the reveal, even when the original
+      // trigger's start and end would both be skipped in a single frame.
+      start: "clamp(top 92%)",
+      end: "max",
       once: true,
       onEnter: () => {
-        gsap.to(el, { opacity: 1, y: 0, duration: MOTION.reveal, delay, ease: MOTION.ease, clearProps: "transform" });
+        gsap.to(el, { opacity: 1, y: 0, duration: MOTION.reveal, delay, ease: MOTION.ease, clearProps: "transform,opacity" });
         headings.forEach((h) => cleanups.push(revealLines(h, { delay: delay + 0.12 })));
       },
     });

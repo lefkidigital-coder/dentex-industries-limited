@@ -4,7 +4,7 @@ import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { ProductGrid } from "@/components/site/ProductCard";
 import { QuoteCta } from "@/components/site/QuoteCta";
 import { getCategory, productsByCategory, type CategorySlug } from "@/data/products";
-import { CATEGORY_ART } from "@/data/refined-images";
+import { CATEGORY_ART, MORE_JAR_STYLES } from "@/data/refined-images";
 
 export const Route = createFileRoute("/products/$category/")({
   loader: ({ params }) => {
@@ -23,6 +23,8 @@ export const Route = createFileRoute("/products/$category/")({
       ],
       meta: [
         { title: t },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary_large_image" },
         { name: "description", content: loaderData.category.metaDescription },
         { property: "og:title", content: t },
         { property: "og:description", content: loaderData.category.metaDescription },
@@ -68,6 +70,21 @@ function CategoryPage() {
           </div>
         </div>
       </section>
+
+      {category.slug === "jars-containers" && (
+        <section className="bg-tech-grey py-8 sm:py-12">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-primary">More jar styles</h2>
+            <div className="mt-8 grid gap-6 sm:grid-cols-3">
+              {MORE_JAR_STYLES.map((image) => (
+                <div key={image.url} className="product-stage aspect-square rounded-2xl p-7 sm:p-9">
+                  <img src={image.url} alt={image.label} loading="lazy" decoding="async" className="h-full w-full object-contain" />
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       <QuoteCta
         title={`Need ${category.name.toLowerCase()} packaging?`}

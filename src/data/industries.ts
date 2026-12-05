@@ -16,8 +16,10 @@ export function isIndustryKey(value: string): value is IndustryKey {
 }
 
 export function industryLabel(key: IndustryKey): string {
-  return INDUSTRY_OPTIONS.find((industry) => industry.key === key)!.label;
+  return INDUSTRY_OPTIONS.find((industry) => industry.key === key)?.label ?? key;
 }
+
+export const HOME_SERVICE_INDUSTRIES = ["pharma", "food", "industrial"] as const;
 
 type IndustryAssignment = {
   industries: IndustryKey[];
@@ -103,6 +105,31 @@ export const PRODUCT_INDUSTRY_ASSIGNMENTS: Record<string, IndustryAssignment> = 
 
 export function productIndustries(product: Product): IndustryKey[] {
   return [...(PRODUCT_INDUSTRY_ASSIGNMENTS[product.slug]?.industries ?? [])];
+}
+
+/** Use explicit sector assignments and give each available category a turn. */
+export function industryRelatedProducts(products: Product[], industry: IndustryKey, limit = 6): Product[] {
+  const matching = products.filter((product) => productIndustries(product).includes(industry));
+  const groups = new Map<string, Product[]>();
+  for (const product of matching) {
+    const group = groups.get(product.category) ?? [];
+    group.push(product);
+    groups.set(product.category, group);
+  }
+  const selected: Product[] = [];
+  while (selected.length < limit) {
+    let added = false;
+    for (const group of groups.values()) {
+      const product = group.shift();
+      if (product) {
+        selected.push(product);
+        added = true;
+      }
+      if (selected.length === limit) break;
+    }
+    if (!added) break;
+  }
+  return selected;
 }
 
 export function productIndustryFit(product: Product): string {

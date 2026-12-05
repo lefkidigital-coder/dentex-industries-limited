@@ -65,6 +65,8 @@ export const Route = createFileRoute("/privacy-policy")({
   head: () => ({
     meta: [
       { title: "Privacy Policy | Dentex Industries Ltd" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "description", content: "How Dentex Industries Limited handles personal information, website services and privacy enquiries." },
       { property: "og:title", content: "Privacy Policy | Dentex Industries Ltd" },
       { property: "og:description", content: "How Dentex Industries Limited handles personal information, website services and privacy enquiries." },

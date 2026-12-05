@@ -17,6 +17,8 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact Us | Dentex Industries Ltd" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "description", content: "Talk to Dentex about your plastic packaging needs. Addis Ababa Road, Off Enterprise Road, Nairobi." },
       { property: "og:title", content: "Contact Dentex Industries Ltd" },
       { property: "og:description", content: "Get a quote or speak with our packaging specialists." },

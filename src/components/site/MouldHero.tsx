@@ -66,7 +66,7 @@ export function MouldHero() {
           <source media={HERO_MOBILE_MEDIA} srcSet={EMPTY_IMAGE} />
           <img
             src={HERO_ART}
-            alt="Dentex packaging range with a black HDPE jerrycan, long-neck bottles, a green-lidded jar and PET preforms"
+            alt="Dentex rigid plastic packaging range: HDPE jerrycan with red cap, round bottles, wide-mouth jar with green lid and closure caps"
             width={1500}
             height={1000}
             fetchPriority="high"
@@ -99,7 +99,7 @@ export function MouldHero() {
               <source media={HERO_DESKTOP_MEDIA} srcSet={EMPTY_IMAGE} />
               <img
                 src={HERO_ART_MOBILE}
-                alt="Dentex packaging range with a black HDPE jerrycan, long-neck bottles, a green-lidded jar and PET preforms"
+                alt="Dentex rigid plastic packaging range: HDPE jerrycan with red cap, round bottles, wide-mouth jar with green lid and closure caps"
                 width={900}
                 height={600}
                 fetchPriority="high"

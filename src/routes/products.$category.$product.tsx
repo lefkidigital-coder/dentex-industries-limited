@@ -28,6 +28,8 @@ export const Route = createFileRoute("/products/$category/$product")({
     return {
       meta: [
         { title: t },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary_large_image" },
         { name: "description", content: loaderData.product.desc },
         { property: "og:title", content: t },
         { property: "og:description", content: loaderData.product.desc },

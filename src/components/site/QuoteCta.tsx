@@ -7,13 +7,15 @@ export function QuoteCta({
   title = "Ready to discuss your packaging?",
   subtitle = "Request a quote or talk to our team directly, we typically respond within one business day.",
   productName,
+  compact = false,
 }: {
   title?: string;
   subtitle?: string;
   productName?: string;
+  compact?: boolean;
 }) {
   return (
-    <section className="bg-primary text-primary-foreground py-12 sm:py-20">
+    <section className={`bg-primary text-primary-foreground ${compact ? "py-8 sm:py-10" : "py-12 sm:py-20"}`}>
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <Reveal>
           <div className="max-w-3xl">

@@ -15,6 +15,8 @@ export const Route = createFileRoute("/about")({
     links: [{ rel: "preload", as: "image", imageSrcSet: HERO_SRCSET, imageSizes: HERO_SIZES, fetchPriority: "high" }],
     meta: [
       { title: "About Us | Dentex Industries Ltd" },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
       { name: "description", content: "A legacy of manufacturing excellence since 1986. Discover Dentex's story, mission, and leadership." },
       { property: "og:title", content: "About Dentex Industries Ltd" },
       { property: "og:description", content: "From a small Kenyan plastic manufacturer to a regional packaging leader." },
